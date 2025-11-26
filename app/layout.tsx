@@ -13,7 +13,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Creditflow - Meet the bank of the future",
+  title: "Venus Finance - La finance nouvelle génération, entre tes mains",
   description: "Modern banking platform for the future",
   generator: "v0.app",
   icons: {

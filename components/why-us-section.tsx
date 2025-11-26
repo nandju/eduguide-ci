@@ -55,7 +55,7 @@ export function WhyUsSection() {
         </div>
 
         {/* Main Title */}
-        <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-16">comment ça marche?</h2>
+        <h2 className="text-5xl md:text-6xl font-base text-foreground mb-16">comment ça marche?</h2>
 
         {/* Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
