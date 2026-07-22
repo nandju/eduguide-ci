@@ -7,7 +7,7 @@ export function LoadingScreen() {
       <div className="absolute top-1/3 text-center">
         {/* 🔥 Place réservée pour l'image du logo ou une illustration */}
         <img
-          src="/assets/images/logo_4.png"   // <-- remplace par ton vrai chemin
+          src="/assets/images/logo.svg"   // <-- remplace par ton vrai chemin
           alt="Illustration Venus Finance"
           className="w-24 h-24 mx-auto mb-12 object-contain"
         />

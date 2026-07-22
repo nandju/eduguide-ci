@@ -8,30 +8,21 @@ import { ThemeProvider } from "@/components/theme-provider"
 
 // Changed from Geist to Poppins font
 const poppins = Poppins({
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700"],
   subsets: ["latin"],
 })
 
 export const metadata: Metadata = {
-  title: "Venus Finance - La finance nouvelle génération, entre tes mains",
-  description: "Modern banking platform for the future",
-  generator: "v0.app",
+  title: "EduGuide CI - Votre avenir commence par le bon choix",
+  description:
+    "EduGuide CI accompagne les élèves, étudiants, parents et professionnels dans la recherche des meilleures écoles, universités et formations en Côte d'Ivoire.",
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
+        url: "/assets/images/logo.svg",
         type: "image/svg+xml",
       },
     ],
-    apple: "/apple-icon.png",
   },
 }
 
@@ -41,11 +32,11 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="fr" suppressHydrationWarning>
       <body className={`${poppins.className} antialiased`}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
+          defaultTheme="light"
           enableSystem
           disableTransitionOnChange
         >

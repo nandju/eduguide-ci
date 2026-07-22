@@ -4,8 +4,8 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: #F4F6F8;
+  --foreground: #132238;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -77,6 +77,14 @@
 @theme inline {
   --font-sans: "Poppins", sans-serif;
   --font-mono: "Poppins", sans-serif;
+  --color-edu-night: #061325;
+  --color-edu-orange: #FF5522;
+  --color-edu-green: #00B56C;
+  --color-edu-blue: #1A73E8;
+  --color-edu-violet: #1E0A3C;
+  --color-edu-slate: #132238;
+  --color-edu-yellow: #FFB800;
+  --color-edu-cream: #F4F6F8;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -116,6 +124,9 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
   * {
     @apply border-border outline-ring/50;
   }
