@@ -1,0 +1,46 @@
+{
+ "captures/accueil": [
+  667,
+  1275
+ ],
+ "captures/liste-etablissements": [
+  643,
+  1235
+ ],
+ "captures/fiche-etablissement-ufhb": [
+  680,
+  1276
+ ],
+ "captures/creer-un-compte": [
+  690,
+  1273
+ ],
+ "photos/accueil-etudiants": [
+  1500,
+  1000
+ ],
+ "photos/etudiante-bibliotheque": [
+  1500,
+  1500
+ ],
+ "photos/amphi-etudiants": [
+  2000,
+  1333
+ ],
+ "photos/projet-numerique": [
+  1920,
+  1280
+ ],
+ "photos/professionnel-entreprise": [
+  1500,
+  1000
+ ],
+ "photos/conseillere-orientation": [
+  1000,
+  1500
+ ],
+ "photos/actualites-reseaux": [
+  1500,
+  1000
+ ]
+}
